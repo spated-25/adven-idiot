@@ -1,0 +1,52 @@
+{
+  "name": "SpeciesJournal",
+  "type": "object",
+  "properties": {
+    "player_id": {
+      "type": "string"
+    },
+    "species_id": {
+      "type": "string"
+    },
+    "species_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "predator",
+        "reptile",
+        "insect",
+        "fish",
+        "bird",
+        "herbivore"
+      ]
+    },
+    "continent": {
+      "type": "string"
+    },
+    "rarity": {
+      "type": "string",
+      "enum": [
+        "common",
+        "uncommon",
+        "rare",
+        "legendary"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "discovered_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "player_id",
+    "species_id",
+    "species_name",
+    "category",
+    "continent"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "GameRoom",
+  "type": "object",
+  "properties": {
+    "room_code": {
+      "type": "string",
+      "description": "6-char join code"
+    },
+    "host_id": {
+      "type": "string"
+    },
+    "guest_id": {
+      "type": "string"
+    },
+    "host_name": {
+      "type": "string"
+    },
+    "guest_name": {
+      "type": "string"
+    },
+    "host_position": {
+      "type": "string",
+      "description": "JSON x,z,continent"
+    },
+    "guest_position": {
+      "type": "string",
+      "description": "JSON x,z,continent"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "waiting",
+        "active",
+        "ended"
+      ],
+      "default": "waiting"
+    }
+  },
+  "required": [
+    "room_code",
+    "host_id",
+    "host_name"
+  ]
+}
